@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>João Gabriel | Front-end Developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho / menu -->
+  <header>
+    <nav>
+      <span class="logo">João Gabriel</span>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul id="menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#orcamento">Orçamento</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Seção de apresentação (cartão de visita) -->
+  <section id="inicio" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-texto">
+        <p class="ola">Olá, eu sou</p>
+        <h1>João Gabriel<br>Catani Cortonezi</h1>
+        <p class="cargo">Front-end Developer</p>
+        <p class="frase">Crio sites e interfaces que unem design e tecnologia para o seu negócio.</p>
+        <a href="#orcamento" class="btn">Solicitar orçamento</a>
+      </div>
+      <div class="hero-imagem">
+        <img src="assets/perfil.png" alt="Foto de João Gabriel" class="avatar">
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção sobre -->
+  <section id="sobre" class="sobre">
+    <div class="container">
+      <h2>Sobre mim</h2>
+      <div class="sobre-grid">
+
+        <div class="sobre-texto">
+          <p class="destaque">Desenvolvedor front-end, apaixonado por transformar ideias em experiências digitais.</p>
+          <p>
+            Sou estudante de Análise e Desenvolvimento de Sistemas e foi no front-end
+            que encontrei o equilíbrio perfeito entre lógica e criatividade. Gosto de
+            entender o problema do cliente antes de escrever a primeira linha de código,
+            porque acredito que um bom site começa pela experiência de quem vai usá-lo.
+          </p>
+          <p>
+            Trabalho com HTML, CSS e JavaScript para construir interfaces limpas,
+            responsivas e que realmente geram resultado. Estou sempre estudando algo novo
+            e buscando deixar cada projeto um pouco melhor que o anterior.
+          </p>
+        </div>
+
+        <div class="sobre-stack">
+          <h3>Tecnologias</h3>
+          <div class="tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Git &amp; GitHub</span>
+            <span>Design Responsivo</span>
+            <span>UI / UX</span>
+            <span>Consumo de APIs</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de serviços -->
+  <section id="servicos" class="servicos">
+    <div class="container">
+      <h2>O que eu faço</h2>
+      <div class="cards-servicos">
+        <div class="card-servico">
+          <span class="icone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2"/>
+              <line x1="3" y1="9" x2="21" y2="9"/>
+              <line x1="7" y1="6.5" x2="7" y2="6.5"/>
+            </svg>
+          </span>
+          <h3>Landing Pages</h3>
+          <p>Páginas de apresentação modernas e responsivas para o seu negócio.</p>
+        </div>
+        <div class="card-servico">
+          <span class="icone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/>
+            </svg>
+          </span>
+          <h3>Sites Institucionais</h3>
+          <p>Sites completos para mostrar a sua marca de forma profissional.</p>
+        </div>
+        <div class="card-servico">
+          <span class="icone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+            </svg>
+          </span>
+          <h3>Interfaces Interativas</h3>
+          <p>Componentes dinâmicos que melhoram a experiência do usuário.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de projetos -->
+  <section id="projetos" class="projetos">
+    <div class="container">
+      <h2>Projetos</h2>
+      <p class="subtitulo">Alguns dos trabalhos que já desenvolvi.</p>
+
+      <!-- Projeto em destaque -->
+      <a href="https://apae-sinop-doacoes.vercel.app/" target="_blank" class="card-destaque">
+        <div class="destaque-thumb">
+          <img src="assets/previews/preview-apae.jpeg" alt="Preview do site de doações da APAE Sinop" loading="lazy">
+        </div>
+        <div class="destaque-body">
+          <div class="destaque-badges">
+            <span class="badge">Projeto social</span>
+            <span class="badge badge-dev">Em desenvolvimento</span>
+          </div>
+          <h3>APAE Sinop · Sementes da Esperança</h3>
+          <p>
+            Plataforma de doações recorrentes que desenvolvi de forma voluntária para a APAE,
+            ajudando a financiar o atendimento de centenas de crianças e adolescentes.
+            É o projeto que mais me orgulha, e segue em constante evolução.
+          </p>
+          <span class="projeto-url">
+            apae-sinop-doacoes.vercel.app
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="7" y1="17" x2="17" y2="7"/>
+              <polyline points="7 7 17 7 17 17"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <div class="cards-projetos">
+
+        <a href="https://lp.toziimoveis.com.br/" target="_blank" class="card-projeto">
+          <div class="projeto-thumb">
+            <img src="assets/previews/preview-tozi.jpeg" alt="Preview da landing page Tozi Imóveis" loading="lazy">
+          </div>
+          <div class="projeto-body">
+            <div class="projeto-topo">
+              <h3>Tozi Imóveis</h3>
+              <span class="seta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </span>
+            </div>
+            <p>Landing page de captação de leads para lançamento imobiliário de alto padrão.</p>
+            <span class="projeto-url">lp.toziimoveis.com.br</span>
+          </div>
+        </a>
+
+        <a href="https://gaia.toziimoveis.com.br/" target="_blank" class="card-projeto">
+          <div class="projeto-thumb">
+            <img src="assets/previews/preview-gaia.jpeg" alt="Preview do site Gaia by SPL" loading="lazy">
+          </div>
+          <div class="projeto-body">
+            <div class="projeto-topo">
+              <h3>Gaia by SPL</h3>
+              <span class="seta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </span>
+            </div>
+            <p>Site de empreendimento residencial resort-style com foco em geração de leads.</p>
+            <span class="projeto-url">gaia.toziimoveis.com.br</span>
+          </div>
+        </a>
+
+        <a href="https://prelancamento.toziimoveis.com/" target="_blank" class="card-projeto">
+          <div class="projeto-thumb">
+            <img src="assets/previews/preview-prelancamento.jpeg" alt="Preview da página de pré-lançamento SPL" loading="lazy">
+          </div>
+          <div class="projeto-body">
+            <div class="projeto-topo">
+              <h3>Pré-lançamento SPL</h3>
+              <span class="seta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </span>
+            </div>
+            <p>Página educativa de pré-lançamento com captação de lista VIP de investidores.</p>
+            <span class="projeto-url">prelancamento.toziimoveis.com</span>
+          </div>
+        </a>
+
+        <a href="https://raizes.toziimoveis.com.br/" target="_blank" class="card-projeto">
+          <div class="projeto-thumb">
+            <img src="assets/previews/preview-raizes.jpeg" alt="Preview do site Raízes SB" loading="lazy">
+          </div>
+          <div class="projeto-body">
+            <div class="projeto-topo">
+              <h3>Raízes SB</h3>
+              <span class="seta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </span>
+            </div>
+            <p>Site de apresentação de empreendimento residencial de alto padrão em Sinop.</p>
+            <span class="projeto-url">raizes.toziimoveis.com.br</span>
+          </div>
+        </a>
+
+        <a href="https://www.carlosfondelo.com.br/" target="_blank" class="card-projeto">
+          <div class="projeto-thumb">
+            <img src="assets/previews/preview-carlosfondelo.jpeg" alt="Preview do site Carlos Fondelo" loading="lazy">
+          </div>
+          <div class="projeto-body">
+            <div class="projeto-topo">
+              <h3>Carlos Fondelo</h3>
+              <span class="seta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </span>
+            </div>
+            <p>Site profissional de corretor de imóveis para divulgação de imóveis e contato.</p>
+            <span class="projeto-url">carlosfondelo.com.br</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de orçamento com integração da BrasilAPI -->
+  <section id="orcamento" class="orcamento">
+    <div class="container">
+      <h2>Vamos trabalhar juntos?</h2>
+      <p class="subtitulo">Preencha o formulário e eu entro em contato com você.</p>
+
+      <form class="form" onsubmit="enviarFormulario(event)">
+
+        <div class="campo">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" placeholder="Seu nome completo" required>
+        </div>
+
+        <div class="campo">
+          <label for="telefone">Telefone (com DDD)</label>
+          <input type="text" id="telefone" placeholder="Ex: 11 99999-9999" maxlength="16">
+          <small class="info" id="dddInfo"></small>
+        </div>
+
+        <div class="linha">
+          <div class="campo">
+            <label for="cep">CEP</label>
+            <input type="text" id="cep" placeholder="Ex: 01001000" maxlength="9">
+            <small class="info" id="cepInfo"></small>
+          </div>
+          <div class="campo">
+            <label for="cidade">Cidade</label>
+            <input type="text" id="cidade" placeholder="Preenchido pelo CEP" readonly>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="endereco">Endereço</label>
+          <input type="text" id="endereco" placeholder="Preenchido pelo CEP" readonly>
+        </div>
+
+        <div class="campo">
+          <label for="cnpj">CNPJ da empresa <span class="opcional">(opcional)</span></label>
+          <input type="text" id="cnpj" placeholder="Ex: 00000000000191" maxlength="18">
+          <small class="info" id="cnpjInfo"></small>
+        </div>
+
+        <div class="campo">
+          <label for="empresa">Empresa</label>
+          <input type="text" id="empresa" placeholder="Preenchido pelo CNPJ" readonly>
+        </div>
+
+        <div class="campo">
+          <label for="mensagem">Conte sobre o seu projeto</label>
+          <textarea id="mensagem" rows="4" placeholder="Quero um site para..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-form">Enviar pedido</button>
+        <p class="form-feedback" id="formFeedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Seção de contato / redes sociais -->
+  <section id="contato" class="contato">
+    <div class="container">
+      <h2>Me siga nas redes</h2>
+      <div class="redes">
+        <a href="https://www.instagram.com/joao.cortonezi/" target="_blank">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/>
+          </svg>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 João Gabriel Catani Cortonezi · Front-end Developer</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
